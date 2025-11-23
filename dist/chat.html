@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LexTrust — Chat seguro</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/main-BmG2nvLJ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DBkz-poX.css">
+  <link rel="stylesheet" crossorigin href="/assets/chat-BzBmSLZW.css">
+</head>
+<body class="theme-blue lextrust-ui">
+  <div class="chat-app">
+    <header class="chat-topbar">
+      <a class="icon-btn icon-btn--ghost" aria-label="Volver al panel" href="dashboard.html">⬅️</a>
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2l8 3v7c0 5.523-3.08 9.41-8 11-4.92-1.59-8-5.477-8-11V5l8-3z" fill="currentColor" opacity="0.15"/>
+            <path d="M22 5v7c0 4.971-2.593 8.22-8 10-5.407-1.78-8-5.029-8-10V5l8-3 8 3z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10.5 13.5l2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">LexTrust</span>
+      </div>
+      <div class="case-info">
+        <p class="case-info__label">Caso activo</p>
+        <p class="case-info__title">Sucesión Familia Gómez</p>
+      </div>
+      <button class="icon-btn" aria-label="Opciones del chat">⋮</button>
+    </header>
+
+    <aside class="chat-sidebar" aria-label="Conversaciones recientes">
+      <div class="sidebar__header">
+        <h2>Conversaciones</h2>
+        <a class="btn btn--ghost" href="chat.html" aria-label="Paso 4: iniciar otra conversación">Nuevo chat</a>
+      </div>
+      <ul class="chat-list">
+        <li class="chat-list__item is-active">
+          <img src="https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=80&q=80" alt="Abogado Juan Pérez" class="chat-list__avatar">
+          <div>
+            <p class="chat-list__name">Abogado Juan Pérez</p>
+            <p class="chat-list__preview">“He revisado los documentos...”</p>
+          </div>
+          <span class="status status--online">Online</span>
+        </li>
+        <li class="chat-list__item">
+          <img src="https://images.unsplash.com/photo-1529665253569-6d01c0eaf7b6?auto=format&fit=crop&w=80&q=80" alt="Equipo de soporte" class="chat-list__avatar">
+          <div>
+            <p class="chat-list__name">Soporte LexTrust</p>
+            <p class="chat-list__preview">“Te compartimos el glosario...”</p>
+          </div>
+          <span class="status">Hace 1h</span>
+        </li>
+        <li class="chat-list__item">
+          <img src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=80&q=80" alt="Abogado María Ruiz" class="chat-list__avatar">
+          <div>
+            <p class="chat-list__name">Abogada María Ruiz</p>
+            <p class="chat-list__preview">“Quedo atenta a los anexos...”</p>
+          </div>
+          <span class="status">Ayer</span>
+        </li>
+      </ul>
+    </aside>
+
+    <section class="chat-panel" aria-label="Conversación seleccionada">
+      <header class="chat-panel__header">
+        <div class="chat-partner">
+          <img src="https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=120&q=80" alt="Abogado Juan Pérez" class="chat-partner__avatar">
+          <div>
+            <p class="chat-partner__name">Abogado Juan Pérez</p>
+            <p class="chat-partner__status">
+              <span class="status-dot status-dot--online"></span>
+              Conectado • responde en minutos
+            </p>
+          </div>
+        </div>
+        <div class="chat-panel__cta">
+          <a class="btn btn--outline" href="glossary.html#docs">
+            Subir documento del caso
+          </a>
+          <div class="chat-panel__bubble" role="status">
+            <span class="chat-panel__step">Paso 4</span>
+            <p>¿Necesitas contexto? Abre el glosario y adjunta tus archivos desde aquí.</p>
+          </div>
+        </div>
+      </header>
+
+      <div class="chat-body">
+        <div class="chat-divider">
+          Hoy — 12 septiembre 2025
+        </div>
+
+        <div class="message message--partner">
+          <p class="message__text">Hola Laura, revisé los últimos documentos anexados. Faltaría el inventario actualizado de bienes.</p>
+          <span class="message__time">11:04 a. m.</span>
+        </div>
+
+        <div class="message message--user">
+          <p class="message__text">Perfecto, lo estoy consolidando. ¿Necesitas que lo firme digitalmente?</p>
+          <span class="message__time">11:12 a. m.</span>
+        </div>
+
+        <div class="message message--partner">
+          <p class="message__text">Sí, idealmente con firma electrónica y adjuntando el avalúo más reciente. Puedes usar el botón “Subir documento”.</p>
+          <span class="message__time">11:14 a. m.</span>
+        </div>
+
+        <div class="chat-divider">
+          Hace 1 día
+        </div>
+
+        <div class="message message--user">
+          <p class="message__text">Gracias por el resumen de pasos. Confirmo que el poder notarial está agendado para el 14 de septiembre.</p>
+          <span class="message__time">18:22 p. m.</span>
+        </div>
+
+        <div class="message message--partner">
+          <p class="message__text">Excelente, estaré pendiente de la confirmación de asistencia. Cualquier ajuste me avisas.</p>
+          <span class="message__time">18:29 p. m.</span>
+        </div>
+      </div>
+
+      <form class="chat-input" action="#" method="post">
+        <label class="chat-input__field">
+          <span class="sr-only">Escribe tu mensaje</span>
+          <textarea placeholder="Escribe tu mensaje..." rows="1"></textarea>
+        </label>
+        <div class="chat-input__actions">
+          <button type="button" class="icon-btn" aria-label="Adjuntar archivo">📎</button>
+          <button type="submit" class="icon-btn icon-btn--primary" aria-label="Enviar mensaje">📤</button>
+        </div>
+        <div class="chat-input__bubble" role="status">
+          <span class="chat-panel__step">Paso 5</span>
+          <p>Cuando cierres la conversación vuelve al <a href="dashboard.html">panel principal</a> para seguir tu checklist.</p>
+        </div>
+      </form>
+    </section>
+  </div>
+</body>
+</html>

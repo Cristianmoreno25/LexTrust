@@ -1,0 +1,32 @@
+{
+  "name": "lextrust",
+  "version": "1.0.0",
+  "description": "Interfaz responsive de LexTrust con TypeScript, D3, Chart.js y Bootstrap",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "lextrust",
+    "legaltech",
+    "vite",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bootstrap": "^5.2.10",
+    "@types/chart.js": "^2.9.41",
+    "@types/d3": "^7.4.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8",
+    "chart.js": "^4.5.1",
+    "d3": "^7.9.0"
+  }
+}

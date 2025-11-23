@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LexTrust — Glosario Legal Interactivo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="glossary.css" />
+  <link rel="stylesheet" href="stepper.css" />
+  <link rel="stylesheet" href="stepper.css" />
+</head>
+<body class="theme-blue lextrust-ui">
+  <div class="glossary-app">
+    <header class="glossary-topbar">
+      <button class="icon-btn icon-btn--ghost" aria-label="Abrir menú lateral">☰</button>
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2l8 3v7c0 5.523-3.08 9.41-8 11-4.92-1.59-8-5.477-8-11V5l8-3z" fill="currentColor" opacity="0.12"/>
+            <path d="M22 5v7c0 4.971-2.593 8.22-8 10-5.407-1.78-8-5.029-8-10V5l8-3 8 3z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10.5 13.5l2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">LexTrust</span>
+      </div>
+      <label class="search">
+        <span class="sr-only">Buscar término legal</span>
+        <span class="search__icon" aria-hidden="true">🔍</span>
+        <input type="search" placeholder="Buscar término legal…" />
+      </label>
+    </header>
+
+    <main class="glossary">
+      <input type="radio" name="term" id="term-herencia" class="term-input" checked>
+      <input type="radio" name="term" id="term-testamento" class="term-input">
+      <input type="radio" name="term" id="term-notaria" class="term-input">
+      <input type="radio" name="term" id="term-albacea" class="term-input">
+      <input type="radio" name="term" id="term-sucesion" class="term-input">
+
+      <section class="glossary__list" aria-label="Términos disponibles" id="docs">
+        <h2 class="section-title">Términos A-Z</h2>
+
+        <label for="term-herencia" class="term-card">
+          <span aria-hidden="true">📦</span>
+          <div>
+            <p class="term-card__title">Herencia</p>
+            <p class="term-card__desc">Conjunto de bienes que recibes.</p>
+          </div>
+        </label>
+
+        <label for="term-testamento" class="term-card">
+          <span aria-hidden="true">📄</span>
+          <div>
+            <p class="term-card__title">Testamento</p>
+            <p class="term-card__desc">Documento donde dejas tus bienes.</p>
+          </div>
+        </label>
+
+        <label for="term-notaria" class="term-card">
+          <span aria-hidden="true">🏛️</span>
+          <div>
+            <p class="term-card__title">Notaría</p>
+            <p class="term-card__desc">Lugar donde se certifican actos.</p>
+          </div>
+        </label>
+
+        <label for="term-albacea" class="term-card">
+          <span aria-hidden="true">👤</span>
+          <div>
+            <p class="term-card__title">Albacea</p>
+            <p class="term-card__desc">Persona encargada de cumplir tu testamento.</p>
+          </div>
+        </label>
+
+        <label for="term-sucesion" class="term-card">
+          <span aria-hidden="true">⚖️</span>
+          <div>
+            <p class="term-card__title">Sucesión intestada</p>
+            <p class="term-card__desc">Proceso cuando no hay testamento.</p>
+          </div>
+        </label>
+      </section>
+
+      <section class="glossary__detail">
+        <article class="detail" data-term="term-herencia">
+          <header>
+            <h1>Herencia</h1>
+            <p class="detail__summary">Conjunto de bienes, derechos y obligaciones que se transmiten a tus herederos cuando falleces.</p>
+          </header>
+          <div class="detail__visual">
+            <div class="illustration">
+              <span aria-hidden="true">🏠 ➜ 👨‍👩‍👧‍👦</span>
+            </div>
+            <p>Representa el traspaso de tus bienes a familiares o personas designadas.</p>
+          </div>
+          <div class="detail__example">
+            <h3>Ejemplo práctico</h3>
+            <p>Si un padre fallece, sus hijos reciben la casa familiar como parte de la herencia.</p>
+          </div>
+          <div class="detail__cta">
+            <a class="btn btn--primary" href="chat.html" aria-label="Hablar con mi abogado sobre herencias">
+              Ver más términos relacionados
+            </a>
+            <div class="detail__guide" role="status">
+              <span class="detail__guide-step">Paso 4</span>
+              <p>¿Dudas sobre <strong>Herencia</strong>? Abre el chat seguro y consúltalo en vivo.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail" data-term="term-testamento">
+          <header>
+            <h1>Testamento</h1>
+            <p class="detail__summary">Documento legal donde defines cómo repartir tus bienes y quién se encargará de cumplir tu voluntad.</p>
+          </header>
+          <div class="detail__visual">
+            <div class="illustration">
+              <span aria-hidden="true">✍️📜</span>
+            </div>
+            <p>Muestra la firma y validación de un documento oficial ante notario.</p>
+          </div>
+          <div class="detail__example">
+            <h3>Ejemplo práctico</h3>
+            <p>Un testamento permite dejar un porcentaje específico de tus bienes a cada hijo y nombrar a un tutor.</p>
+          </div>
+          <div class="detail__cta">
+            <a class="btn btn--primary" href="chat.html" aria-label="Hablar con mi abogado sobre testamentos">
+              Ver más términos relacionados
+            </a>
+            <div class="detail__guide" role="status">
+              <span class="detail__guide-step">Paso 4</span>
+              <p>Resuelve tus preguntas de <strong>Testamento</strong> dirigiéndote al chat con tu abogado.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail" data-term="term-notaria">
+          <header>
+            <h1>Notaría</h1>
+            <p class="detail__summary">Oficina pública donde un notario da fe de actos legales como testamentos o poderes notariales.</p>
+          </header>
+          <div class="detail__visual">
+            <div class="illustration">
+              <span aria-hidden="true">🏛️🖋️</span>
+            </div>
+            <p>Simboliza el edificio donde se validan documentos con sello oficial.</p>
+          </div>
+          <div class="detail__example">
+            <h3>Ejemplo práctico</h3>
+            <p>Para validar un testamento, debes acudir a la notaría, firmar el documento y registrarlo con el notario.</p>
+          </div>
+          <div class="detail__cta">
+            <a class="btn btn--primary" href="chat.html" aria-label="Hablar con mi abogado sobre notarías">
+              Ver más términos relacionados
+            </a>
+            <div class="detail__guide" role="status">
+              <span class="detail__guide-step">Paso 4</span>
+              <p>Después de leer sobre <strong>Notaría</strong>, pregunta en el chat qué documentos debes llevar.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail" data-term="term-albacea">
+          <header>
+            <h1>Albacea</h1>
+            <p class="detail__summary">Persona de confianza que se encarga de administrar y repartir tu herencia según lo que indicaste.</p>
+          </header>
+          <div class="detail__visual">
+            <div class="illustration">
+              <span aria-hidden="true">🤝📜</span>
+            </div>
+            <p>Representa al encargado de cumplir los deseos plasmados en el testamento.</p>
+          </div>
+          <div class="detail__example">
+            <h3>Ejemplo práctico</h3>
+            <p>Puedes nombrar como albacea a una hermana o amigo para que supervise la repartición de tus bienes.</p>
+          </div>
+          <div class="detail__cta">
+            <a class="btn btn--primary" href="chat.html" aria-label="Hablar con mi abogado sobre albaceas">
+              Ver más términos relacionados
+            </a>
+            <div class="detail__guide" role="status">
+              <span class="detail__guide-step">Paso 4</span>
+              <p>Comparte tus dudas sobre el rol del <strong>Albacea</strong> y recibe orientación en el chat.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail" data-term="term-sucesion">
+          <header>
+            <h1>Sucesión intestada</h1>
+            <p class="detail__summary">Proceso legal para repartir bienes cuando la persona fallecida no dejó testamento.</p>
+          </header>
+          <div class="detail__visual">
+            <div class="illustration">
+              <span aria-hidden="true">⚖️👨‍👩‍👧‍👦</span>
+            </div>
+            <p>La ley determina quiénes son los herederos y cómo se divide el patrimonio.</p>
+          </div>
+          <div class="detail__example">
+            <h3>Ejemplo práctico</h3>
+            <p>Si una persona muere sin testamento, sus hijos reciben partes iguales según la legislación vigente.</p>
+          </div>
+          <div class="detail__cta">
+            <a class="btn btn--primary" href="chat.html" aria-label="Hablar con mi abogado sobre sucesión intestada">
+              Ver más términos relacionados
+            </a>
+            <div class="detail__guide" role="status">
+              <span class="detail__guide-step">Paso 4</span>
+              <p>¿Sin testamento? Pulsa el botón y conversa sobre <strong>Sucesión intestada</strong>.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <nav class="stepper" aria-label="Guía de pasos LexTrust">
+      <div class="stepper__intro">
+        <p class="stepper__title">Guía de pasos</p>
+        <p class="stepper__subtitle">Paso 5 de 6 — Glosario legal</p>
+      </div>
+      <ol class="stepper__list">
+        <li class="stepper__item is-complete">
+          <a href="index.html">
+            <span class="stepper__number">1</span>
+            <span class="stepper__label">Iniciar sesión</span>
+          </a>
+        </li>
+        <li class="stepper__item is-complete">
+          <a href="register.html">
+            <span class="stepper__number">2</span>
+            <span class="stepper__label">Crear cuenta</span>
+          </a>
+        </li>
+        <li class="stepper__item is-complete">
+          <a href="dashboard.html">
+            <span class="stepper__number">3</span>
+            <span class="stepper__label">Panel cliente</span>
+          </a>
+        </li>
+        <li class="stepper__item is-complete">
+          <a href="chat.html">
+            <span class="stepper__number">4</span>
+            <span class="stepper__label">Chat seguro</span>
+          </a>
+        </li>
+        <li class="stepper__item is-active">
+          <a href="glossary.html" aria-current="step">
+            <span class="stepper__number">5</span>
+            <span class="stepper__label">Glosario legal</span>
+          </a>
+        </li>
+        <li class="stepper__item">
+          <a href="lawyer-dashboard.html">
+            <span class="stepper__number">6</span>
+            <span class="stepper__label">Panel abogado</span>
+          </a>
+        </li>
+      </ol>
+      <div class="stepper__actions">
+        <span class="stepper__hint">Aprende los términos y luego revisa el panel del abogado.</span>
+        <div class="stepper__buttons">
+          <a class="stepper__button stepper__button--ghost" href="chat.html">← Paso 4: Chat seguro</a>
+          <a class="stepper__button stepper__button--primary" href="lawyer-dashboard.html">Paso 6: Panel abogado →</a>
+        </div>
+      </div>
+    </nav>
+
+    <footer class="site-footer">
+      © 2025 LexTrust — Glosario Legal Educativo.
+    </footer>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

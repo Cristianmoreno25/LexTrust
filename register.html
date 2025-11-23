@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LexTrust — Crear cuenta</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="register.css" />
+  <link rel="stylesheet" href="stepper.css" />
+</head>
+<body class="theme-blue lextrust-ui">
+  <main class="register">
+    <section class="register__card" aria-labelledby="register-title">
+      <header class="register__header">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 2l8 3v7c0 5.523-3.08 9.41-8 11-4.92-1.59-8-5.477-8-11V5l8-3z" fill="currentColor" opacity="0.15"/>
+              <path d="M22 5v7c0 4.971-2.593 8.22-8 10-5.407-1.78-8-5.029-8-10V5l8-3 8 3z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.5 13.5l2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__name">LexTrust</span>
+        </div>
+        <h1 id="register-title" class="register__title">Crear una cuenta nueva</h1>
+      </header>
+
+      <input type="radio" name="role" id="role-client" class="role-input" checked>
+      <input type="radio" name="role" id="role-lawyer" class="role-input">
+
+      <div class="role-switch" role="tablist" aria-label="Selecciona tu tipo de cuenta">
+        <label for="role-client" class="role-switch__tab" role="tab" aria-controls="form-client" aria-selected="true">
+          <span aria-hidden="true">🧑‍💼</span> Cliente
+        </label>
+
+        <label for="role-lawyer" class="role-switch__tab" role="tab" aria-controls="form-lawyer" aria-selected="false">
+          <span aria-hidden="true">⚖️</span> Abogado
+        </label>
+        <span class="role-switch__indicator" aria-hidden="true"></span>
+      </div>
+
+      <form class="form" action="#" method="post" enctype="multipart/form-data" novalidate>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="full-name" class="form__label">Nombre completo</label>
+            <input id="full-name" name="full-name" type="text" class="input" placeholder="Nombre y apellidos" autocomplete="name" required>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label for="reg-email" class="form__label">Correo electrónico</label>
+            <input id="reg-email" name="email" type="email" class="input" placeholder="correo@dominio.com" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="form__split">
+          <div class="form__group">
+            <label for="password" class="form__label">Contraseña</label>
+            <input id="password" name="password" type="password" class="input" placeholder="••••••••" autocomplete="new-password" required>
+          </div>
+          <div class="form__group">
+            <label for="confirm-password" class="form__label">Confirmar contraseña</label>
+            <input id="confirm-password" name="confirm-password" type="password" class="input" placeholder="••••••••" autocomplete="new-password" required>
+          </div>
+        </div>
+
+        <div class="form__row">
+          <div class="form__group">
+            <label for="location" class="form__label">País o ciudad</label>
+            <div class="select">
+              <select id="location" name="location" required>
+                <option value="">Selecciona una opción</option>
+                <option>Ciudad de México, MX</option>
+                <option>Bogotá, CO</option>
+                <option>Lima, PE</option>
+                <option>Buenos Aires, AR</option>
+                <option>Madrid, ES</option>
+              </select>
+              <span class="select__icon" aria-hidden="true">⌄</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form__row form__row--lawyer">
+          <div class="form__group">
+            <label for="cert-doc" class="form__label">Certificación profesional (PDF)</label>
+            <label class="upload">
+              <input id="cert-doc" name="cert-doc" type="file" accept="application/pdf">
+              <span class="upload__button">Subir documento</span>
+              <span class="upload__hint">PDF máx. 5 MB</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form__guide-floating">
+          <a href="dashboard.html" class="btn btn--primary" aria-label="Paso 2: Ir al panel para comenzar con tu abogado">
+            Crear cuenta
+          </a>
+          <div class="form__guide-bubble" role="status">
+            <span class="form__guide-step">Paso 2</span>
+            <p>Completa los datos y pulsa <strong>“Crear cuenta”</strong> para conocer tu panel.</p>
+          </div>
+        </div>
+
+        <p class="form__footnote">
+          ¿Ya tienes cuenta?
+          <a href="index.html" class="link">Inicia sesión</a>
+        </p>
+      </form>
+    </section>
+
+    <aside class="register__artwork" aria-hidden="true">
+      <svg class="art" viewBox="0 0 560 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración de registro legal">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="var(--brand)" stop-opacity="0.04"/>
+          </linearGradient>
+        </defs>
+        <rect width="560" height="420" rx="24" fill="url(#bg)"/>
+        <g stroke="var(--brand)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M160 300h240" />
+          <path d="M200 120h160v200H200z" opacity="0.4"/>
+          <path d="M220 150h120v40H220z" />
+        </g>
+        <g fill="var(--ink-2)" opacity="0.6">
+          <circle cx="180" cy="180" r="24"/>
+          <circle cx="380" cy="180" r="24"/>
+        </g>
+        <g stroke="var(--brand)" stroke-width="5">
+          <path d="M200 260c20 0 30-20 50-20s30 20 50 20 30-20 50-20 30 20 50 20" fill="none" stroke-linecap="round"/>
+        </g>
+        <g fill="var(--brand)" opacity="0.3">
+          <rect x="150" y="80" width="80" height="24" rx="12"/>
+          <rect x="330" y="80" width="80" height="24" rx="12"/>
+        </g>
+      </svg>
+    </aside>
+  </main>
+
+  <nav class="stepper" aria-label="Guía de pasos LexTrust">
+    <div class="stepper__intro">
+      <p class="stepper__title">Guía de pasos</p>
+      <p class="stepper__subtitle">Paso 2 de 6 — Crear cuenta</p>
+    </div>
+    <ol class="stepper__list">
+      <li class="stepper__item is-complete">
+        <a href="index.html">
+          <span class="stepper__number">1</span>
+          <span class="stepper__label">Iniciar sesión</span>
+        </a>
+      </li>
+      <li class="stepper__item is-active">
+        <a href="register.html" aria-current="step">
+          <span class="stepper__number">2</span>
+          <span class="stepper__label">Crear cuenta</span>
+        </a>
+      </li>
+      <li class="stepper__item">
+        <a href="dashboard.html">
+          <span class="stepper__number">3</span>
+          <span class="stepper__label">Panel cliente</span>
+        </a>
+      </li>
+      <li class="stepper__item">
+        <a href="chat.html">
+          <span class="stepper__number">4</span>
+          <span class="stepper__label">Chat seguro</span>
+        </a>
+      </li>
+      <li class="stepper__item">
+        <a href="glossary.html">
+          <span class="stepper__number">5</span>
+          <span class="stepper__label">Glosario legal</span>
+        </a>
+      </li>
+      <li class="stepper__item">
+        <a href="lawyer-dashboard.html">
+          <span class="stepper__number">6</span>
+          <span class="stepper__label">Panel abogado</span>
+        </a>
+      </li>
+    </ol>
+    <div class="stepper__actions">
+      <span class="stepper__hint">Verifica tu información antes de continuar.</span>
+      <div class="stepper__buttons">
+        <a class="stepper__button stepper__button--ghost" href="index.html">← Paso 1: Iniciar sesión</a>
+        <a class="stepper__button stepper__button--primary" href="dashboard.html">Paso 3: Panel cliente →</a>
+      </div>
+    </div>
+  </nav>
+
+  <footer class="site-footer">
+    © 2025 LexTrust — Confianza Legal Digital.
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

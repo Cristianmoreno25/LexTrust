@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LexTrust — Panel del Abogado</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lawyer-dashboard.css" />
+</head>
+<body class="theme-blue lextrust-ui">
+  <div class="lawyer-app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2l8 3v7c0 5.523-3.08 9.41-8 11-4.92-1.59-8-5.477-8-11V5l8-3z" fill="currentColor" opacity="0.12"/>
+            <path d="M22 5v7c0 4.971-2.593 8.22-8 10-5.407-1.78-8-5.029-8-10V5l8-3 8 3z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10.5 13.5l2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">LexTrust</span>
+      </div>
+      <div class="topbar__actions">
+        <div class="case-title">
+          <p class="case-title__label">Panel del abogado</p>
+          <p class="case-title__value">Dr. Juan Pérez</p>
+        </div>
+        <button class="icon-btn" aria-label="Notificaciones">
+          🔔
+          <span class="icon-btn__badge">4</span>
+        </button>
+        <div class="user-menu">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Foto del abogado" class="user-menu__avatar">
+          <div>
+            <p class="user-menu__name">Dr. Juan Pérez</p>
+            <p class="user-menu__role">Especialista en sucesiones</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside class="sidebar" aria-label="Navegación principal">
+      <nav class="menu">
+        <a class="menu__item menu__item--active" href="#">
+          <span aria-hidden="true">📁</span> Mis casos
+        </a>
+        <a class="menu__item" href="#">
+          <span aria-hidden="true">💬</span> Chat con clientes
+        </a>
+        <a class="menu__item" href="#">
+          <span aria-hidden="true">📄</span> Documentos
+        </a>
+        <a class="menu__item" href="#">
+          <span aria-hidden="true">📊</span> Panel de progreso
+        </a>
+        <a class="menu__item" href="#">
+          <span aria-hidden="true">⚙️</span> Configuración
+        </a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div>
+          <p class="hero__eyebrow">Resumen de casos activos</p>
+          <h1>Bienvenido, Dr. Pérez. Estos son tus casos activos.</h1>
+        </div>
+        <div class="hero__filters">
+          <label class="search">
+            <span class="sr-only">Buscar cliente</span>
+            <span class="search__icon" aria-hidden="true">🔍</span>
+            <input type="search" placeholder="Buscar cliente o expediente" />
+          </label>
+          <label class="select">
+            <span class="sr-only">Filtrar por estado</span>
+            <select>
+              <option>Todos los estados</option>
+              <option>Inicio</option>
+              <option>Documentación</option>
+              <option>Revisión</option>
+              <option>Aprobación</option>
+              <option>Finalizado</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="cases-grid">
+        <article class="case-card">
+          <header>
+            <div>
+              <p class="case-card__client">Laura Hernández</p>
+              <p class="case-card__id">Expediente LXT-98214</p>
+            </div>
+            <span class="case-card__stage">Revisión</span>
+          </header>
+          <div class="progress">
+            <span class="progress__label">Avance 70%</span>
+            <div class="progress__bar">
+              <span style="width:70%;"></span>
+            </div>
+          </div>
+          <p class="case-card__update">📅 Última actualización: 10 Sep 2025</p>
+          <div class="case-card__cta">
+            <div class="case-card__actions">
+              <a class="btn btn--outline" href="dashboard.html" data-bs-toggle="tooltip" data-bs-title="Abrir resumen completo del expediente">Ver detalles</a>
+              <a class="btn btn--ghost" href="chat.html" data-bs-toggle="tooltip" data-bs-title="Continuar conversación segura">Abrir chat</a>
+              <a class="btn btn--ghost" href="glossary.html#docs" data-bs-toggle="tooltip" data-bs-title="Revisar y descargar archivos">Ver documentos</a>
+            </div>
+            <div class="case-card__guide" role="status">
+              <span class="case-card__guide-step">Paso 1</span>
+              <p>Abre el detalle, conversa en el chat o visita documentos según lo necesites.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <header>
+            <div>
+              <p class="case-card__client">Familia Gómez</p>
+              <p class="case-card__id">Expediente LXT-77103</p>
+            </div>
+            <span class="case-card__stage case-card__stage--green">Documentación</span>
+          </header>
+          <div class="progress">
+            <span class="progress__label">Avance 45%</span>
+            <div class="progress__bar">
+              <span style="width:45%;"></span>
+            </div>
+          </div>
+          <p class="case-card__update">📅 Última actualización: 09 Sep 2025</p>
+          <div class="case-card__cta">
+            <div class="case-card__actions">
+              <a class="btn btn--outline" href="dashboard.html" data-bs-toggle="tooltip" data-bs-title="Abrir resumen completo del expediente">Ver detalles</a>
+              <a class="btn btn--ghost" href="chat.html" data-bs-toggle="tooltip" data-bs-title="Continuar conversación segura">Abrir chat</a>
+              <a class="btn btn--ghost" href="glossary.html#docs" data-bs-toggle="tooltip" data-bs-title="Revisar y descargar archivos">Ver documentos</a>
+            </div>
+            <div class="case-card__guide" role="status">
+              <span class="case-card__guide-step">Paso 1</span>
+              <p>Sigue la ruta: detalle → chat → documentos para cerrar este hito.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <header>
+            <div>
+              <p class="case-card__client">Carlos Méndez</p>
+              <p class="case-card__id">Expediente LXT-65002</p>
+            </div>
+            <span class="case-card__stage">Aprobación</span>
+          </header>
+          <div class="progress">
+            <span class="progress__label">Avance 82%</span>
+            <div class="progress__bar">
+              <span style="width:82%;"></span>
+            </div>
+          </div>
+          <p class="case-card__update">📅 Última actualización: 08 Sep 2025</p>
+          <div class="case-card__cta">
+            <div class="case-card__actions">
+              <a class="btn btn--outline" href="dashboard.html" data-bs-toggle="tooltip" data-bs-title="Abrir resumen completo del expediente">Ver detalles</a>
+              <a class="btn btn--ghost" href="chat.html" data-bs-toggle="tooltip" data-bs-title="Continuar conversación segura">Abrir chat</a>
+              <a class="btn btn--ghost" href="glossary.html#docs" data-bs-toggle="tooltip" data-bs-title="Revisar y descargar archivos">Ver documentos</a>
+            </div>
+            <div class="case-card__guide" role="status">
+              <span class="case-card__guide-step">Paso 1</span>
+              <p>Ingresa al tablero, envía un mensaje rápido y comparte los papeles clave.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <header>
+            <div>
+              <p class="case-card__client">María Ruiz</p>
+              <p class="case-card__id">Expediente LXT-54018</p>
+            </div>
+            <span class="case-card__stage case-card__stage--green">Inicio</span>
+          </header>
+          <div class="progress">
+            <span class="progress__label">Avance 15%</span>
+            <div class="progress__bar">
+              <span style="width:15%;"></span>
+            </div>
+          </div>
+          <p class="case-card__update">📅 Última actualización: 07 Sep 2025</p>
+          <div class="case-card__cta">
+            <div class="case-card__actions">
+              <a class="btn btn--outline" href="dashboard.html" data-bs-toggle="tooltip" data-bs-title="Abrir resumen completo del expediente">Ver detalles</a>
+              <a class="btn btn--ghost" href="chat.html" data-bs-toggle="tooltip" data-bs-title="Continuar conversación segura">Abrir chat</a>
+              <a class="btn btn--ghost" href="glossary.html#docs" data-bs-toggle="tooltip" data-bs-title="Revisar y descargar archivos">Ver documentos</a>
+            </div>
+            <div class="case-card__guide" role="status">
+              <span class="case-card__guide-step">Paso 1</span>
+              <p>Repite la secuencia: analiza, conversa y carga archivos.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="secondary">
+        <div class="widgets">
+          <article class="widget widget--chart">
+            <div class="widget__header">
+              <p class="widget__label">Distribución por estado</p>
+              <p class="widget__hint">Actualizado hoy</p>
+            </div>
+            <canvas id="casesChart" aria-label="Distribución de casos por etapa"></canvas>
+          </article>
+          <article class="widget widget--sparkline">
+            <div class="widget__header">
+              <p class="widget__label">Productividad semanal</p>
+              <p class="widget__hint">Casos gestionados por día</p>
+            </div>
+            <svg id="productivitySparkline" role="img" aria-label="Productividad semanal de casos"></svg>
+          </article>
+          <article class="widget">
+            <p class="widget__label">Casos en progreso</p>
+            <p class="widget__value">12</p>
+            <span class="widget__trend">+2 esta semana</span>
+          </article>
+          <article class="widget">
+            <p class="widget__label">Casos finalizados</p>
+            <p class="widget__value">34</p>
+            <span class="widget__trend widget__trend--up">+5 últimos 30 días</span>
+          </article>
+          <article class="widget">
+            <p class="widget__label">Alertas pendientes</p>
+            <p class="widget__value widget__value--warning">3</p>
+            <span class="widget__trend widget__trend--down">-1 respecto a ayer</span>
+          </article>
+        </div>
+
+        <div class="alerts">
+          <header>
+            <h2>Alertas y recordatorios</h2>
+            <span>Automatizados por LexTrust</span>
+          </header>
+          <ul class="alerts__list">
+            <li>
+              <p class="alerts__title">Firma pendiente — Laura Hernández</p>
+              <p class="alerts__meta">Vence el 14 Sep · Documento poder notarial</p>
+              <button class="link">Enviar recordatorio</button>
+            </li>
+            <li>
+              <p class="alerts__title">Subir documentos — Familia Gómez</p>
+              <p class="alerts__meta">Faltan anexos fiscales · Revisión 2</p>
+              <button class="link">Abrir expediente</button>
+            </li>
+            <li>
+              <p class="alerts__title">Audiencia agendada — Carlos Méndez</p>
+              <p class="alerts__meta">16 Sep · Tribunal Regional</p>
+              <button class="link">Ver agenda</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © 2025 LexTrust — Gestión Legal Simplificada.
+    </footer>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

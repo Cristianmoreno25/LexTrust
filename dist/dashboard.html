@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LexTrust — Panel del Cliente</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/main-BmG2nvLJ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DBkz-poX.css">
+  <link rel="stylesheet" crossorigin href="/assets/clientPanel-CKlld9ra.css">
+</head>
+<body class="theme-blue lextrust-ui">
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2l8 3v7c0 5.523-3.08 9.41-8 11-4.92-1.59-8-5.477-8-11V5l8-3z" fill="currentColor" opacity="0.15"/>
+            <path d="M22 5v7c0 4.971-2.593 8.22-8 10-5.407-1.78-8-5.029-8-10V5l8-3 8 3z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10.5 13.5l2.2 2.2 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <strong class="brand__name">LexTrust</strong>
+      </div>
+      <div class="topbar__actions">
+        <div class="user-chip">
+          <span class="user-chip__avatar">L</span>
+          <div>
+            <p class="user-chip__name">Laura Hernández</p>
+            <p class="user-chip__role">Cliente</p>
+          </div>
+        </div>
+        <button class="icon-btn" aria-label="Notificaciones">
+          🔔
+          <span class="icon-btn__badge">3</span>
+        </button>
+        <button class="btn btn--ghost">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <aside class="sidebar" aria-label="Navegación principal">
+      <nav class="menu">
+        <a class="menu__item menu__item--active" href="dashboard.html">
+          <span aria-hidden="true">🏠</span> Inicio
+        </a>
+        <a class="menu__item" href="glossary.html#docs">
+          <span aria-hidden="true">📄</span> Documentos
+        </a>
+        <a class="menu__item" href="chat.html">
+          <span aria-hidden="true">💬</span> Chat
+        </a>
+        <a class="menu__item" href="glossary.html">
+          <span aria-hidden="true">📚</span> Glosario
+        </a>
+        <a class="menu__item" href="register.html">
+          <span aria-hidden="true">⚙️</span> Configuración / Datos
+        </a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="hero">
+        <div>
+          <p class="hero__eyebrow">Mi proceso sucesorio</p>
+          <h1 class="hero__title">Hola, Laura. Aquí está el estado de tu proceso.</h1>
+        </div>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="chat.html" aria-label="Paso 3: Abrir el chat seguro">
+            Abrir chat con mi abogado
+          </a>
+          <div class="hero__bubble" role="status">
+            <span class="hero__bubble-step">Paso 3</span>
+            <p>¿Necesitas coordinar algo? Pulsa el botón y abre el chat seguro.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="progress-card">
+        <header class="progress-card__header">
+          <h2>Avance general</h2>
+          <span class="progress-card__percent">70%</span>
+        </header>
+        <div class="progress-track" role="list" aria-label="Etapas del proceso">
+          <div class="progress-step is-complete">
+            <span class="progress-step__icon">1</span>
+            <p class="progress-step__label">Inicio</p>
+          </div>
+          <div class="progress-step is-complete">
+            <span class="progress-step__icon">2</span>
+            <p class="progress-step__label">Documentación</p>
+          </div>
+          <div class="progress-step is-current">
+            <span class="progress-step__icon">3</span>
+            <p class="progress-step__label">Revisión</p>
+          </div>
+          <div class="progress-step">
+            <span class="progress-step__icon">4</span>
+            <p class="progress-step__label">Aprobación</p>
+          </div>
+          <div class="progress-step">
+            <span class="progress-step__icon">5</span>
+            <p class="progress-step__label">Finalizado</p>
+          </div>
+          <span class="progress-track__fill" style="width:70%;" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="info-grid">
+        <article class="info-card">
+          <div class="info-card__icon" aria-hidden="true">📅</div>
+          <h3>Última actualización</h3>
+          <p>10 de septiembre de 2025</p>
+          <small>Se validó el testamento y anexos digitales.</small>
+        </article>
+        <article class="info-card">
+          <div class="info-card__icon" aria-hidden="true">⏰</div>
+          <h3>Próximo paso</h3>
+          <p>Firma de poderes notariales</p>
+          <small>Programado para 14 de septiembre, 10:00 a.m.</small>
+        </article>
+        <article class="info-card info-card--lawyer">
+          <div class="info-card__icon" aria-hidden="true">👨‍⚖️</div>
+          <div class="lawyer">
+            <img src="https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=200&q=80" alt="Foto del abogado asignado" class="lawyer__avatar">
+            <div>
+              <h3>Abogado asignado</h3>
+              <p class="lawyer__name">Alejandro García</p>
+              <p class="lawyer__contact">+57 311 555 1020 · alejandro@lextrust.com</p>
+            </div>
+          </div>
+          <button class="btn btn--outline">Contactar ahora</button>
+        </article>
+      </section>
+
+      <section class="timeline">
+        <header class="timeline__header">
+          <h2>Historial del proceso</h2>
+          <span>Últimos eventos</span>
+        </header>
+        <ol class="timeline__list">
+          <li class="timeline__item">
+            <span class="timeline__date">12 Sep 2025</span>
+            <div class="timeline__content">
+              <h3>Documento complementario cargado</h3>
+              <p>Laura subió el comprobante de inventario patrimonial.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date">09 Sep 2025</span>
+            <div class="timeline__content">
+              <h3>Comentario del abogado</h3>
+              <p>Alejandro solicitó la actualización del listado de herederos.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date">05 Sep 2025</span>
+            <div class="timeline__content">
+              <h3>Documentación validada</h3>
+              <p>El equipo legal confirmó la recepción del testamento digitalizado.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date">30 Ago 2025</span>
+            <div class="timeline__content">
+              <h3>Proceso iniciado</h3>
+              <p>Se registró el expediente #LXT-98214 con todos los participantes.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
